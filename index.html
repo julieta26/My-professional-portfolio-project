@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julieta Barbieri | Veterinaria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Julieta Barbieri</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuHamburguesa" aria-controls="menuHamburguesa" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuHamburguesa">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#acerca-de-mi">Acerca de mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center py-5 bg-light">
+        <div class="container">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=200" alt="Julieta Barbieri" class="img-fluid rounded-circle mb-3 profile-img">
+            <h1 class="display-4 fw-bold text-success">Julieta Barbieri</h1>
+            <p class="lead text-muted">Médica Veterinaria</p>
+        </div>
+    </header>
+
+    <section id="portfolio" class="portfolio-section py-5">
+        <div class="container">
+            <h2 class="text-center">Portfolio</h2>
+            <p class="text-center text-muted mb-4">Casos clínicos y pacientes destacados</p>
+            
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center">
+                        <a href="#">
+                            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&q=80&w=400" class="card-img-top animal-img img-fluid" alt="Chihuahua">
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Proyecto 1: Caninos</h5>
+                            <p class="card-text text-muted">Atención y seguimiento clínico adaptado a razas pequeñas (Chihuahua).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center">
+                        <a href="#">
+                            <img src="https://images.unsplash.com/photo-1570042225831-d98fa7577f1e?auto=format&fit=crop&q=80&w=400" class="card-img-top animal-img img-fluid" alt="Vaca">
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Proyecto 2: Ganadería</h5>
+                            <p class="card-text text-muted">Planes de control sanitario y medicina preventiva en ganado bovino.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center">
+                        <a href="#">
+                            <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa52?auto=format&fit=crop&q=80&w=400" class="card-img-top animal-img img-fluid" alt="Caballo">
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Proyecto 3: Equinos</h5>
+                            <p class="card-text text-muted">Asistencia en rehabilitación y medicina deportiva para caballos de alto rendimiento.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="acerca-de-mi" class="about-section py-5 bg-light text-center">
+        <div class="container" style="max-width: 800px;">
+            <h2>Acerca de mí</h2>
+            <hr class="w-25 mx-auto mb-4">
+            <p class="lead">
+                Soy una médica veterinaria oriunda de **Buenos Aires**. Me gradué con orgullo de la **Universidad de Buenos Aires (UBA)** y he tenido la gran oportunidad de expandir mis horizontes profesionales realizando **residencias médicas a nivel mundial**. Mi misión es brindar soluciones médicas avanzadas y compasivas para mejorar el bienestar de todo tipo de animales.
+            </p>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-section py-5">
+        <div class="container" style="max-width: 600px;">
+            <h2 class="text-center mb-4">Contacto</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre Completo</label>
+                    <input type="text" class="form-control" id="nombre" placeholder="Ingresa tu nombre" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Correo Electrónico</label>
+                    <input type="email" class="form-control" id="email" placeholder="nombre@correo.com" required>
+                </div>
+                <div class="mb-3">
+                    <label for="mensaje" class="form-label">Tu Mensaje o Consulta</label>
+                    <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribe aquí tu mensaje..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-success w-100 fw-bold">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <div class="social-icons mb-3">
+                <a href="https://www.facebook.com" target="_blank" class="text-white mx-2 fs-4"><i class="bi bi-facebook"></i></a>
+                <a href="https://www.instagram.com" target="_blank" class="text-white mx-2 fs-4"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.youtube.com" target="_blank" class="text-white mx-2 fs-4"><i class="bi bi-youtube"></i></a>
+                <a href="https://www.twitter.com" target="_blank" class="text-white mx-2 fs-4"><i class="bi bi-twitter"></i></a>
+                <a href="https://www.linkedin.com" target="_blank" class="text-white mx-2 fs-4"><i class="bi bi-linkedin"></i></a>
+            </div>
+            <p class="mb-0">&copy; 2026 Julieta Barbieri. Todos los derechos reservados.</p>
+            <small class="text-muted">Creado en Julio de 2026</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
